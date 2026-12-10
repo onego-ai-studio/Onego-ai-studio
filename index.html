@@ -50,6 +50,13 @@
           <label class="upload-box" for="photoInput"><span class="upload-symbol">＋</span><strong>Upload a photo</strong><small>JPG, PNG or WEBP</small><img id="photoPreview" alt="Photo preview"><input id="photoInput" type="file" accept="image/png,image/jpeg,image/webp"></label>
           <label class="upload-box audio-box" for="audioInput"><span class="upload-symbol">♫</span><strong>Upload audio</strong><small>MP3, WAV or M4A</small><span id="audioName" class="file-name">No audio selected</span><input id="audioInput" type="file" accept="audio/*"></label>
         </div>
+        <div class="text-voice-panel">
+          <label for="scriptInput">Or type what you want the photo to say</label>
+          <textarea id="scriptInput" rows="4" maxlength="1200" placeholder="Type your words here..."></textarea>
+          <div class="settings-row voice-row"><label for="voiceSelect">AI voice</label><select id="voiceSelect"><option value="female">Female voice</option><option value="male">Male voice</option></select></div>
+          <button type="button" class="preview-voice-btn" id="previewVoiceBtn">Preview text aloud on this device</button>
+          <small class="text-note">Device voice preview only. Server-generated voice and lip-sync will be enabled after the AI engine is connected.</small>
+        </div>
         <div class="settings-row"><label for="quality">Output quality</label><select id="quality"><option>Standard preview</option><option>HD (when supported)</option></select></div>
         <button class="generate-btn" id="generateBtn">Generate video <span>→</span></button>
         <p class="disclaimer" id="status">Demo interface: AI generation is not connected yet. Your files stay in this browser preview.</p>
