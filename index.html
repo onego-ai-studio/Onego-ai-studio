@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ONEGO AI STUDIO — bring photos to life with AI video tools.">
+  <title>ONEGO AI STUDIO</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">O</span><span>ONEGO <b>AI STUDIO</b></span></a>
+    <nav><a href="#tools">AI Tools</a><a href="#how">How it works</a><a href="#about">About</a></nav>
+    <button class="login-btn" id="loginBtn">Sign in</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">YOUR CREATIVE AI WORKSPACE</span>
+        <h1>Bring your photos<br><span>to life.</span></h1>
+        <p>Turn a still image into a talking or singing video. Upload your photo and audio, choose a tool, and create something memorable.</p>
+        <a class="primary-btn" href="#creator">Start creating <span>→</span></a>
+        <div class="trust"><span class="pulse"></span> Simple tools. Big imagination.</div>
+      </div>
+      <div class="hero-art" aria-label="Abstract portrait illustration">
+        <div class="glow"></div><div class="portrait"><div class="hair"></div><div class="face"><i class="eye left"></i><i class="eye right"></i><i class="nose"></i><i class="mouth"></i></div><div class="neck"></div><div class="shoulders"></div></div>
+        <div class="float-card card-one">♫ <span>Make it sing</span></div>
+        <div class="float-card card-two">◉ <span>Make it speak</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="tools">
+      <div class="section-heading"><div><span class="eyebrow">EXPLORE THE STUDIO</span><h2>What would you like to create?</h2></div><p>Choose a tool to get started.</p></div>
+      <div class="tool-grid">
+        <button class="tool-card selected" data-tool="sing"><span class="tool-icon">♫</span><h3>AI Singing Photo</h3><p>Make a portrait perform your favourite song.</p><span class="card-link">Try this tool →</span></button>
+        <button class="tool-card" data-tool="talk"><span class="tool-icon">◖</span><h3>AI Talking Photo</h3><p>Make a still photo speak with an audio track.</p><span class="card-link">Try this tool →</span></button>
+        <button class="tool-card" data-tool="video"><span class="tool-icon">▣</span><h3>Video Lip Sync</h3><p>Synchronise a video with a new voice or song.</p><span class="card-link">Coming soon</span></button>
+        <button class="tool-card" data-tool="avatar"><span class="tool-icon">✧</span><h3>AI Avatar</h3><p>Build a digital presenter for your content.</p><span class="card-link">Coming soon</span></button>
+        <button class="tool-card" data-tool="speech"><span class="tool-icon">⌁</span><h3>Text to Speech</h3><p>Turn written words into spoken audio.</p><span class="card-link">Coming soon</span></button>
+        <button class="tool-card" data-tool="library"><span class="tool-icon">▤</span><h3>My Creations</h3><p>Find your recent generated videos.</p><span class="card-link">Coming soon</span></button>
+      </div>
+    </section>
+
+    <section class="creator-section" id="creator">
+      <div class="creator-intro"><span class="eyebrow">CREATE YOUR FIRST VIDEO</span><h2 id="creatorTitle">Make a photo sing</h2><p id="creatorDesc">Add a clear face photo and an audio file. Your finished video will be generated here once the AI engine is connected.</p>
+      <div class="steps"><span><b>01</b> Upload photo</span><span><b>02</b> Add audio</span><span><b>03</b> Generate</span></div></div>
+      <div class="creator-panel">
+        <div class="upload-grid">
+          <label class="upload-box" for="photoInput"><span class="upload-symbol">＋</span><strong>Upload a photo</strong><small>JPG, PNG or WEBP</small><img id="photoPreview" alt="Photo preview"><input id="photoInput" type="file" accept="image/png,image/jpeg,image/webp"></label>
+          <label class="upload-box audio-box" for="audioInput"><span class="upload-symbol">♫</span><strong>Upload audio</strong><small>MP3, WAV or M4A</small><span id="audioName" class="file-name">No audio selected</span><input id="audioInput" type="file" accept="audio/*"></label>
+        </div>
+        <div class="settings-row"><label for="quality">Output quality</label><select id="quality"><option>Standard preview</option><option>HD (when supported)</option></select></div>
+        <button class="generate-btn" id="generateBtn">Generate video <span>→</span></button>
+        <p class="disclaimer" id="status">Demo interface: AI generation is not connected yet. Your files stay in this browser preview.</p>
+      </div>
+    </section>
+
+    <section class="how-section" id="how"><span class="eyebrow">THREE SIMPLE STEPS</span><h2>From photo to performance.</h2><div class="how-grid"><div><b>1</b><h3>Choose your photo</h3><p>Use a clear, front-facing portrait that you have permission to use.</p></div><div><b>2</b><h3>Add your audio</h3><p>Upload a song, voice recording or supported audio file.</p></div><div><b>3</b><h3>Create and download</h3><p>When the AI service is connected, generate your video and save it.</p></div></div></section>
+  </main>
+
+  <footer id="about"><a class="brand" href="#"><span class="brand-mark">O</span><span>ONEGO <b>AI STUDIO</b></span></a><p>Make something amazing.</p><small>© 2026 ONEGO AI STUDIO. Use photos and audio only when you have the rights or permission.</small></footer>
+  <script src="app.js"></script>
+</body>
+</html>
